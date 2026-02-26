@@ -1,0 +1,39 @@
+.pizza-detail {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.pizza-detail:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.pizza-detail-img {
+  height: 100%;
+  object-fit: cover;
+  min-height: 400px;
+}
+
+.pizza-detail .card-body {
+  padding: 2rem;
+}
+
+.pizza-detail .card-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.pizza-detail .list-unstyled li {
+  padding: 0.25rem 0;
+}
+
+@media (max-width: 768px) {
+  .pizza-detail-img {
+    min-height: 300px;
+  }
+  
+  .pizza-detail .card-body {
+    padding: 1.5rem;
+  }
+}
